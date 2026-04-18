@@ -1,0 +1,37 @@
+For database, we are using drizzle orm to interact with the database.
+    Neon is used to host the database.
+    Drizzle is used to interact with the database.
+    Drizzle config is used to configure the database.
+    Drizzle schema is used to create the database schema.
+    Drizzle migrations are used to create the database migrations.
+    Drizzle seeds are used to create the database seeds.
+    Drizzle tests are used to create the database tests.
+    Drizzle docs are used to create the database docs.
+    Drizzle examples are used to create the database examples.
+    Drizzle tutorials are used to create the database tutorials.
+    Drizzle blog is used to create the database blog.
+    Drizzle news is used to create the database news.
+    Drizzle events is used to create the database events.
+    Drizzle products is used to create the database products.
+    Drizzle services is used to create the database services.
+    Drizzle testimonials is used to create the database testimonials.
+    Drizzle faq is used to create the database faq.
+    https://orm.drizzle.team/docs/get-started/neon-new 
+    https://console.neon.tech/app/org-cold-mode-48641747/projects 
+    https://neon.com/docs/ai/neon-mcp-server
+Clerk is used to handle the authentication.
+    https://clerk.com/docs/nextjs/getting-started/quickstart
+    dashboard: https://dashboard.clerk.com/
+    api: https://clerk.com/docs/references/api/rest-api
+    sdk: https://clerk.com/docs/references/sdks/overview
+    sdk: https://clerk.com/docs/references/sdks/overview
+
+Next.js is used to handle the server side rendering.
+    https://nextjs.org/docs/app/building-your-application/routing/route-handlers
+React is used to handle the client side rendering.
+Tailwind css is used to handle the styling.
+Typescript is used to handle the type safety.
+Eslint is used to handle the code quality.
+Prettier is used to handle the code formatting.
+Commitlint is used to handle the commit messages.
+Husky is used to handle the precommit hooks.

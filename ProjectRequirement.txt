@@ -1,0 +1,1 @@
+this is workout logging app. plan a table schem to log workout, each workout can have multiple excerises and each exercise can have mutiple sets. make sure this is normalised. the schema must be created using drizzle orm for a progres db hosted on neon.
