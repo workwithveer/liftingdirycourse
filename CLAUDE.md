@@ -4,6 +4,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 @AGENTS.md
 
+## Docs First
+
+Before generating any code, **always read the relevant file(s) in `/docs`** and ensure the output conforms to the standards and decisions documented there.
+
+| File | Read before... |
+|---|---|
+| `docs/ui.md` | Writing any UI, components, styling, or date formatting |
+| `docs/architecture.md` | Adding dependencies, auth logic, or database code |
+| `docs/requirements.md` | Implementing any feature or data model change |
+
+Never assume — if the relevant doc exists, read it first.
+
 ## Commands
 
 ```bash
